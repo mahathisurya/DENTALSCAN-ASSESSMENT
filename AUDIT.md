@@ -1,0 +1,9 @@
+The scanning flow is well-structured and easy to follow, with a clear five-step progression (front, left, right,upper,lower). The visual mouth guide gives users a helpful framing reference and the auto-capture approach is a smart touch, it reduces effort and helps standardise input quality without putting the burden on the user.
+
+That said, the experience could feel a bit smoother when it comes to guidance and feedback. Instructions like "turn slightly" or "open your mouth slightly" are fairly generic and for first-time users especially, they can leave a little too much to interpretation. The upper and lower teeth steps are noticeably trickier, they ask users for precise head tilt, mouth positioning and framing all at once, which can cause hesitation and inconsistency.
+
+Real-time feedback on scan readiness is another area with room to grow. Clearer indicators for things like distance (too close,too far) or stability would go a long way and a simple "hold still" state or countdown before auto-capture would give users more confidence about when a scan is actually about to happen.
+
+On the technical side, mobile camera stability is a real challenge. Hand shake, varying distances, inconsistent lighting and differences in front camera quality across devices all affect scan reliability and these issues are amplified during the upper and lower steps, where users are already holding a somewhat uncomfortable position. Catching bad images is only half the job. If users don't know how to fix the problem, strict validation just becomes a dead end.
+
+The upload and analysis phase feels clean, though a bit more transparency would help, explicit progress states like uploading, validating and analysing would make the wait feel less. The foundation is solid. Clearer guidance, stronger real-time feedback and better handling of mobile constraints would make the experience even better.
